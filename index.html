@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NvM Planner — AUTOSAR Non-Volatile Memory Planning Studio</title>
+  <meta name="description" content="Interactive studio for AUTOSAR NvM (Non-Volatile Memory Manager): concept guide, block designer, memory layout, write strategy simulator, job queue, and block inspector.">
+  <meta name="theme-color" content="#0891b2">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/views.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="sidebar-overlay" onclick="App.toggleSidebar()"></div>
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="mobile-header" id="mobileHeader"></div>
+    <main class="main" id="main"></main>
+  </div>
+  <script src="./assets/js/nvm-engine.js"></script>
+  <script src="./assets/js/presets.js"></script>
+  <script src="./assets/js/store.js"></script>
+  <script src="./assets/js/app.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

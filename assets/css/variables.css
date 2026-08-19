@@ -1,0 +1,88 @@
+/* NvM Planner — Design Tokens */
+
+[data-theme="dark"] {
+  --brand: #0891b2;
+  --brand-hover: #0e7490;
+  --brand-light: rgba(8, 145, 178, 0.15);
+  --accent: #f59e0b;
+  --accent-light: rgba(245, 158, 11, 0.12);
+
+  --success: #16a34a;
+  --success-light: rgba(22, 163, 74, 0.12);
+  --error: #dc2626;
+  --error-light: rgba(220, 38, 38, 0.12);
+  --warning: #f59e0b;
+  --warning-light: rgba(245, 158, 11, 0.12);
+  --info: #3b82f6;
+  --info-light: rgba(59, 130, 246, 0.12);
+
+  --bg: #0f172a;
+  --bg-card: #1e293b;
+  --bg-elevated: #334155;
+  --bg-input: #0f172a;
+  --bg-sidebar: #1e293b;
+  --text: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border: #334155;
+  --border-light: #1e293b;
+
+  --block-native: #3b82f6;
+  --block-redundant: #8b5cf6;
+  --block-dataset: #f59e0b;
+  --block-native-light: rgba(59, 130, 246, 0.15);
+  --block-redundant-light: rgba(139, 92, 246, 0.15);
+  --block-dataset-light: rgba(245, 158, 11, 0.15);
+}
+
+[data-theme="light"] {
+  --brand: #0891b2;
+  --brand-hover: #0e7490;
+  --brand-light: rgba(8, 145, 178, 0.1);
+  --accent: #f59e0b;
+  --accent-light: rgba(245, 158, 11, 0.1);
+
+  --success: #16a34a;
+  --success-light: rgba(22, 163, 74, 0.08);
+  --error: #dc2626;
+  --error-light: rgba(220, 38, 38, 0.08);
+  --warning: #f59e0b;
+  --warning-light: rgba(245, 158, 11, 0.08);
+  --info: #3b82f6;
+  --info-light: rgba(59, 130, 246, 0.08);
+
+  --bg: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-input: #ffffff;
+  --bg-sidebar: #f1f5f9;
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --border: #cbd5e1;
+  --border-light: #e2e8f0;
+
+  --block-native: #3b82f6;
+  --block-redundant: #8b5cf6;
+  --block-dataset: #f59e0b;
+  --block-native-light: rgba(59, 130, 246, 0.1);
+  --block-redundant-light: rgba(139, 92, 246, 0.1);
+  --block-dataset-light: rgba(245, 158, 11, 0.1);
+}
+
+:root {
+  --sidebar-w: 260px;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.15);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.25);
+  --glow: 0 0 0 3px rgba(8,145,178,0.2);
+  --transition: all 200ms ease;
+  --font-mono: 'SF Mono', 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+}
