@@ -2,11 +2,11 @@
 
 **AUTOSAR Non-Volatile Memory Planning Studio**
 
-![License](https://img.shields.io/badge/License-MIT-blue)
-![Version](https://img.shields.io/badge/Version-1.0.0-cyan)
-![PWA](https://img.shields.io/badge/PWA-Yes-success)
-![Dependencies](https://img.shields.io/badge/Dependencies-Zero-success)
-![Author](https://img.shields.io/badge/Author-Cedric.Wang-cyan)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](./CHANGELOG.md)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-green.svg)](#)
+[![PWA Ready](https://img.shields.io/badge/PWA-ready-purple.svg)](./manifest.json)
+[![Author: Cedric.Wang](https://img.shields.io/badge/author-Cedric.Wang-teal.svg)](https://cedric.wang/)
 
 An interactive, zero-dependency studio for understanding and planning AUTOSAR NvM (Non-Volatile Memory Manager) configurations — the BSW module that manages persistent data storage in automotive ECUs.
 
